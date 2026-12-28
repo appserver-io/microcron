@@ -37,7 +37,7 @@ namespace AppserverIo\Microcron;
  * @license   http://opensource.org/licenses/osl-3.0.php Open Software License (OSL 3.0)
  * @link      http://www.appserver.io/
  */
-class CronExpressionTest extends \PHPUnit_Framework_TestCase
+class CronExpressionTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -140,10 +140,10 @@ class CronExpressionTest extends \PHPUnit_Framework_TestCase
      * @covers AppserverIo\Microcron\CronExpression::setExpression
      * @covers AppserverIo\Microcron\CronExpression::setPart
      *
-     * @expectedException \InvalidArgumentException
      */
     public function testInvalidCronsWillFail()
     {
+        $this->expectException(\InvalidArgumentException::class);
         // only five digits
         CronExpression::factory('* * * * 1');
         // seven digits
@@ -157,10 +157,10 @@ class CronExpressionTest extends \PHPUnit_Framework_TestCase
      *
      * @covers AppserverIo\Microcron\CronExpression::setPart
      *
-     * @expectedException \InvalidArgumentException
      */
     public function testInvalidPartsWillFail()
     {
+        $this->expectException(\InvalidArgumentException::class);
         $cron = CronExpression::factory('* * * * * *');
         $cron->setPart(1, 'abc');
     }

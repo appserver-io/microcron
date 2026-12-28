@@ -37,7 +37,7 @@ namespace AppserverIo\Microcron;
  * @license   http://opensource.org/licenses/osl-3.0.php Open Software License (OSL 3.0)
  * @link      http://www.appserver.io/
  */
-class SecondsFieldTest extends \PHPUnit_Framework_TestCase
+class SecondsFieldTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
