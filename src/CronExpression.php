@@ -112,7 +112,7 @@ class CronExpression extends SimpleCron
      *
      * @return CronExpression
      */
-    public static function factory($expression, SimpleFieldFactory $fieldFactory = null)
+    public static function factory($expression, ?SimpleFieldFactory $fieldFactory = null)
     {
         $mappings = array(
             '@yearly' => '0 0 0 1 1 *',

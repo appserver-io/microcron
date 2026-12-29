@@ -4,11 +4,11 @@
   "homepage": "https://github.com/appserver-io/microcron",
   "license": "OSL-3.0",
   "require": {
-    "php": ">=5.4.0",
+    "php": ">=8.2",
     "mtdowling/cron-expression": "~1.0"
   },
   "require-dev": {
-    "appserver-io/build": "^2.0"
+    "phpunit/phpunit": "^10.5"
   },
   "autoload": {
     "psr-4": {
